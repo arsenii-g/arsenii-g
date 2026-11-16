@@ -1,4 +1,4 @@
-# Arsenii · Backend Developer (Java / Spring Boot)
+# Arsenii · Backend Developer
 
 📍 Murcia, Spain · Open to remote and hybrid internships · ✉️ [github@arseniig.me](mailto:github@arseniig.me)
 

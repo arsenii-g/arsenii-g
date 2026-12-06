@@ -10,21 +10,20 @@ Computer Engineering student (Computing specialisation) at the **University of M
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino_%2F_ESP32-00878F?style=flat&logo=arduino&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-- **Languages:** Java, Python, SQL, C++, JavaScript, Bash.
+- **Languages:** Java, Rust, Python, SQL, C++, JavaScript, Bash.
 - **Backend & Data:** Spring Boot, Spring Data JPA, H2, Jackson, FastAPI, SQLAlchemy, Pydantic, SQLite.
 - **Networking & Concurrency:** Sockets, TCP, UDP, WebSocket, multithreading.
-- **Testing:** pytest.
 - **Hardware integration:** Arduino UNO and ESP32 telemetry over Wi-Fi, JSON data contracts.
 - **Tools & DevOps:** Git, GitHub Actions, Maven, CMake, Linux.
 - **Methodologies:** OOP, layered architecture, design patterns, data structures and algorithms.
